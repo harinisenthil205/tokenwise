@@ -1,0 +1,13 @@
+TOKENWISE SUBMISSION PACKAGE
+
+This ZIP contains a full Next.js project source package.
+To use it: extract the ZIP, then in its folder run `npm.cmd install` and `npm.cmd run dev`.
+If you prefer to keep your existing scaffold, copy the contents of this ZIP into your existing tokenwise folder and allow files to be replaced, then run `npm.cmd install`.
+
+Before submission:
+- Verify official pricing and update src/lib/cost-engine.ts and PRICING_SOURCES.md with date-checked rates.
+- Add OPENAI_API_KEY to .env.local only if you want AI intake; never include the key in the ZIP.
+- Run npm.cmd run lint, npm.cmd test, npm.cmd run build and record real outcomes in TESTS.md.
+- Report sharing is an in-memory demo; configure Supabase for durable public links.
+- Email delivery and real rate limiting / daily spend cap remain production integration tasks; do not claim them as complete.
+- Complete BUILD_LOG.md and CUSTOMER_CONVERSATIONS.md with real work and interviews only.
